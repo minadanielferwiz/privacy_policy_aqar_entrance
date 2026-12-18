@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية والشروط — Aqar Entrance | Privacy Policy</title>
+  <meta name="description" content="سياسة الخصوصية وشروط الاستخدام الرسمية لتطبيق Aqar Entrance للعقارات في مصر.">
+  <meta name="theme-color" content="#0A192F">
+  <style>
+    :root {
+      --navy: #0A192F;
+      --navy-mid: #162A45;
+      --navy-light: #1E3A5F;
+      --gold: #D4AF37;
+      --blue: #2563EB;
+      --emerald: #059669;
+      --amber: #D97706;
+      --red: #DC2626;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-alt: #F1F5F9;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --text-subtle: #64748B;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow: 0 8px 24px rgba(10, 25, 47, 0.06);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--navy);
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-inline-start: 16px;
+      top: -100px;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: 10px;
+      z-index: 1000;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #000000;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+    }
+
+    .nav-link:hover {
+      background: var(--border);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1.5px solid var(--navy);
+      background: var(--navy);
+      color: #FFFFFF;
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .lang-btn:hover {
+      background: var(--navy-light);
+      border-color: var(--navy-light);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 20px 56px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 55%, var(--navy-light) 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.18);
+      color: #FDE68A;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.55rem, 3.2vw, 2.1rem);
+      line-height: 1.3;
+    }
+
+    .hero p {
+      margin: 0;
+      color: #E2E8F0;
+      max-width: 68ch;
+      font-size: 0.98rem;
+    }
+
+    .meta-row {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.86rem;
+      color: #CBD5E1;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 14px;
+    }
+
+    .meta-row code {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #FFFFFF;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.84rem;
+    }
+
+    .alert-box {
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      border-inline-start: 5px solid var(--red);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      color: #7F1D1D;
+    }
+
+    .alert-box strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1rem;
+      color: #991B1B;
+    }
+
+    .alert-box p {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      margin-bottom: 24px;
+    }
+
+    .toc h2 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-inline-start: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 24px;
+      font-size: 0.92rem;
+    }
+
+    .toc a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .toc a:hover {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 84px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .badge-red { background: #FEE2E2; color: #B91C1C; }
+    .badge-blue { background: #DBEAFE; color: #1D4ED8; }
+    .badge-amber { background: #FEF3C7; color: #B45309; }
+    .badge-green { background: #D1FAE5; color: #047857; }
+    .badge-navy { background: #E2E8F0; color: var(--navy); }
+
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 1.22rem;
+      color: var(--navy);
+      line-height: 1.4;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--surface-alt);
+    }
+
+    .card h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      color: var(--navy-light);
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    .card ul {
+      margin: 0;
+      padding-inline-start: 22px;
+      color: var(--text-muted);
+    }
+
+    .card li {
+      margin-bottom: 10px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .card li strong {
+      color: var(--text);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 0.92rem;
+    }
+
+    caption {
+      text-align: start;
+      padding: 10px 14px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      padding: 11px 14px;
+      text-align: start;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #F8FAFC;
+      color: var(--navy);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .pill-no { background: #D1FAE5; color: #065F46; }
+    .pill-cond { background: #FEF3C7; color: #92400E; }
+
+    .cta-box {
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--red);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 9px 16px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .cta-btn:hover {
+      background: #B91C1C;
+      color: #FFFFFF;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-subtle);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .contact-item a,
+    .contact-item strong {
+      font-size: 0.94rem;
+      word-break: break-word;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 22px 20px;
+      text-align: center;
+      color: var(--text-subtle);
+      font-size: 0.88rem;
+    }
+
+    footer nav {
+      margin-top: 8px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 24px 18px; }
+      .card { padding: 20px 18px; }
+      .topbar-inner { padding: 10px 14px; }
+    }
+
+    @media print {
+      .topbar, .lang-btn, .cta-btn { display: none; }
+      body { background: #FFFFFF; }
+      .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-skip-ar="تخطي إلى المحتوى" data-skip-en="Skip to content">تخطي إلى المحتوى</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="Aqar Entrance">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M11.2 2.4L12 5.2L12.8 2.4L20.8 21.4H16.3L13.1 13.6H10.9L7.7 21.4H3.2L11.2 2.4Z" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span>Aqar Entrance</span>
+      </a>
+      <div class="nav-actions">
+        <a class="nav-link" href="../delete-account/" data-lang="ar">حذف الحساب والبيانات</a>
+        <a class="nav-link" href="../delete-account/?lang=en" data-lang="en" hidden>Delete Account</a>
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language to English">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- ==================== ARABIC VERSION ==================== -->
+    <div data-lang="ar">
+      <section class="hero">
+        <span class="hero-eyebrow">الوثيقة القانونية الرسمية</span>
+        <h1>سياسة الخصوصية والشروط — Aqar Entrance</h1>
+        <p>توضح هذه الصفحة كيف يجمع تطبيق <strong>Aqar Entrance</strong> بياناتك ويستخدمها ويحميها، بالإضافة إلى الشروط المنظمة لصحة المستندات ونشر الإعلانات العقارية في جمهورية مصر العربية.</p>
+        <div class="meta-row">
+          <span><strong>آخر تحديث:</strong> 18 ديسمبر 2026</span>
+          <span><strong>اسم التطبيق:</strong> Aqar Entrance</span>
+          <span><strong>معرّف الحزمة:</strong> <code>com.AqarEntrance.platform</code></span>
+        </div>
+      </section>
+
+      <div class="alert-box" role="note">
+        <strong>تنويه قانوني هام</strong>
+        <p>يجب أن تكون جميع الأوراق والمستندات المقدمة من الشركات العقارية والمطورين العقاريين والحساب الفردي والعملاء (السجل التجاري، البطاقة الضريبية، بطاقة الرقم القومي، وعقود الوحدات) سليمة وصحيحة بنسبة 100%، ولا تتحمل إدارة <strong>Aqar Entrance</strong> أي علاقة أو مسؤولية قانونية في حال عدم سلامة أي من هذه الأوراق.</p>
+      </div>
+
+      <nav class="toc" aria-label="محتويات الصفحة">
+        <h2>محتويات الصفحة</h2>
+        <ol>
+          <li><a href="#ar-data">البيانات التي يتم جمعها واستخدامها</a></li>
+          <li><a href="#ar-third-party">الأذونات والخدمات والأطراف الثالثة</a></li>
+          <li><a href="#ar-security">أمان البيانات والاحتفاظ بها وحذف الحساب</a></li>
+          <li><a href="#ar-docs">صحة المستندات (الشركات والأفراد)</a></li>
+          <li><a href="#ar-clients">سياسات والتزامات العميل</a></li>
+          <li><a href="#ar-liability">دور المنصة وحدود المسؤولية</a></li>
+          <li><a href="#ar-ugc">ضوابط المحتوى والإبلاغ عن المخالفات</a></li>
+          <li><a href="#ar-rights">حقوقك، خصوصية الأطفال، والتواصل</a></li>
+        </ol>
+      </nav>
+
+      <section class="card" id="ar-data">
+        <span class="badge badge-green">حماية البيانات والخصوصية</span>
+        <h2>1. البيانات التي يتم جمعها وكيفية استخدامها</h2>
+        <p>نجمع فقط البيانات الأساسية اللازمة لتشغيل التطبيق وتوثيق الحسابات وتوصيل طلبات المعاينة. <strong>نحن لا نبيع بياناتك الشخصية</strong> لأي طرف ثالث، ولا يعرض التطبيق إعلانات تجارية تابعة لشبكات إعلانية خارجية.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="ملخص البيانات المجموعة">
+          <table>
+            <caption>ملخص فئات البيانات في تطبيق Aqar Entrance</caption>
+            <thead>
+              <tr>
+                <th>الفئة</th>
+                <th>أمثلة البيانات</th>
+                <th>غرض الجمع</th>
+                <th>المشاركة مع أطراف أخرى</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>معلومات الحساب والملف الشخصي</strong></td>
+                <td>الاسم الكامل / اسم الشركة، البريد الإلكتروني، رقم الهاتف، نوع الحساب (عميل / فردي / شركة وساطة / شركة تطوير)، المدينة أو منطقة العمل، عنوان الشركة وبيانات مسؤول التواصل، النبذة التعريفية، معرّف المستخدم.</td>
+                <td>إنشاء الحساب وإدارته، تسجيل الدخول، عرض بيانات المعلن على إعلاناته، والتواصل.</td>
+                <td><span class="pill pill-cond">حسب الإجراء</span><br>يظهر اسم وصورة المعلن على إعلاناته العامة؛ وتُشارك بيانات تواصل العميل (الاسم والهاتف) مع المعلن فقط عند إرسال طلب معاينة.</td>
+              </tr>
+              <tr>
+                <td><strong>الصور والفيديوهات</strong></td>
+                <td>الصورة الشخصية، وصور وفيديوهات الوحدات العقارية التي ترفعها بنفسك.</td>
+                <td>عرض الملف الشخصي والإعلانات العقارية داخل التطبيق.</td>
+                <td><span class="pill pill-cond">محتوى منشور</span><br>تظهر صور العقار للجمهور بعد اعتماد الإعلان.</td>
+              </tr>
+              <tr>
+                <td><strong>مستندات التوثيق (KYC والملكية)</strong></td>
+                <td>السجل التجاري والبطاقة الضريبية (للشركات)، بطاقة الرقم القومي وجه وظهر (للحساب الفردي والعميل المعلن)، وعقد ملكية أو تخصيص الوحدة (PDF).</td>
+                <td>التحقق من هوية المعلن ومنع الاحتيال والامتثال لسياسات المنصة فقط.</td>
+                <td><span class="pill pill-no">لا تُعرض ولا تُباع</span><br>تحفظ بسرية ولا تُعرض للعامة أو لأي جهات خارجية إلا بموجب طلب قانوني رسمي.</td>
+              </tr>
+              <tr>
+                <td><strong>نشاط التطبيق ومعرّفات الجهاز</strong></td>
+                <td>العقارات المفضلة، طلبات المعاينة، الإعلانات المبلّغ عنها، ورمز الإشعارات الفورية (FCM Device Token).</td>
+                <td>تشغيل المفضلة، إرسال أكواد التحقق (OTP) وتنبيهات المعاينة، وحماية المنصة.</td>
+                <td><span class="pill pill-cond">مزود خدمة</span><br>يُستخدم رمز FCM عبر Firebase Cloud Messaging لتوصيل الإشعارات فقط.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>مبدأ تقليل البيانات:</strong> لا نطلب إدخال أرقام هوية أو سجل تجاري غير مستخدمة أثناء التسجيل؛ وتُطلب المستندات الرسمية فقط عند إتمام خطوة التوثيق أو رفع عقار كمالك.</li>
+          <li><strong>البيانات التي لا نجمعها:</strong> لا نجمع بيانات البطاقات البنكية أو الدفع الإلكتروني (التطبيق لا يجري معاملات مالية)، ولا نتتبع موقعك الجغرافي الدقيق (GPS) في الخلفية، ولا نصل إلى جهات اتصالك أو رسائلك النصية.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="ar-third-party">
+        <span class="badge badge-blue">الأذونات والخدمات الخارجية</span>
+        <h2>2. الأذونات والخدمات والأطراف الثالثة</h2>
+        <h3>أ. الخدمات التقنية المدمجة</h3>
+        <ul>
+          <li><strong>Firebase Cloud Messaging &amp; Firebase Core (Google):</strong> لتوصيل الإشعارات الفورية وأكواد تفعيل الحساب (OTP) وتنبيهات طلبات المعاينة حتى عند إغلاق التطبيق.</li>
+          <li><strong>Google Sign-In &amp; Firebase Authentication (Google):</strong> عند اختيارك تسجيل الدخول بحساب Google، نستلم رمز التحقق (ID Token) والاسم والبريد الإلكتروني والصورة الشخصية من Google لإنشاء أو فتح حسابك.</li>
+          <li><strong>الاستضافة وتخزين الملفات:</strong> تُعالج طلبات التطبيق عبر خوادم مؤمنة (HTTPS)، وتُحفظ الصور والمستندات في مساحة تخزين سحابية محمية.</li>
+        </ul>
+        <p>يمكنك مراجعة سياسات الخصوصية الرسمية لشركة Google:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a> |
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">الخصوصية والأمان في Firebase</a>.
+        </p>
+
+        <h3>ب. أذونات الجهاز المستخدمة</h3>
+        <ul>
+          <li><strong>الاتصال بالإنترنت والشبكة:</strong> لتحميل العقارات وإرسال الطلبات.</li>
+          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> اختياري، لإظهار تنبيهات أكواد التحقق وطلبات المعاينة.</li>
+          <li><strong>اختيار الصور والملفات:</strong> نستخدم منتقي الصور والمستندات الرسمي للنظام (Android Photo Picker / File Picker) فقط عند ضغطك لرفع صورة أو ملف PDF، دون طلب صلاحية الوصول الكامل لمعرض الصور.</li>
+          <li><strong>فتح التطبيقات الخارجية (عند طلبك فقط):</strong> فتح خرائط Google لعرض موقع العقار، أو تطبيق الهاتف/واتساب/البريد عند ضغطك على زر التواصل أو الدعم.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="ar-security">
+        <span class="badge badge-green">الأمان وحذف البيانات</span>
+        <h2>3. أمان البيانات، الاحتفاظ بها، وحذف الحساب</h2>
+        <ul>
+          <li><strong>التشفير أثناء النقل:</strong> تتم جميع الاتصالات بين التطبيق والخادم عبر بروتوكولات مشفّرة (HTTPS/TLS) مع تعطيل الاتصال غير المشفّر (Cleartext Traffic).</li>
+          <li><strong>تأمين الجلسات وكلمات المرور:</strong> تُحفظ رموز الجلسة (Access/Refresh Tokens) بشكل مشفّر داخل التخزين الآمن للجهاز (Android Keystore / iOS Keychain) مع تعطيل النسخ الاحتياطي التلقائي للبيانات الحساسة (<code>allowBackup=false</code>). <strong>لا يتم حفظ كلمة مرورك كنص صريح</strong> على الجهاز أبداً.</li>
+          <li><strong>عزل بيانات الحسابات:</strong> تُعزل البيانات المخزنة مؤقتاً لكل حساب على حدة، وتُمسح جميع الرموز والكاش المحلي والإشعارات والملفات المؤقتة عند تسجيل الخروج.</li>
+          <li><strong>مدة الاحتفاظ بالبيانات:</strong> نحتفظ ببياناتك طالما كان حسابك نشطاً. عند حذف الحساب أو طلب حذفه، نُزيل بيانات الحساب والملف الشخصي والمفضلة والإعلانات المرتبطة به نهائياً خلال مدة لا تتجاوز <strong>30 يوماً</strong>، مع الاحتفاظ فقط بالحد الأدنى من السجلات إذا كان ذلك مطلوباً بموجب قانون سارٍ أو للتحقيق في واقعة احتيال أو نزاع قائم.</li>
+          <li><strong>حذف الحساب والبيانات:</strong> يمكنك حذف حسابك نهائياً في أي وقت من داخل التطبيق (من <em>الملف الشخصي</em> أو <em>المزيد والخدمات</em> ← <em>حذف الحساب نهائياً</em>)، أو عبر الإنترنت دون إعادة تثبيت التطبيق من خلال صفحة حذف الحساب أدناه.</li>
+        </ul>
+        <div class="cta-box">
+          <span>تريد حذف حسابك أو جزء من بياناتك دون فتح التطبيق؟</span>
+          <a class="cta-btn" href="../delete-account/">انتقل إلى صفحة حذف الحساب</a>
+        </div>
+      </section>
+
+      <section class="card" id="ar-docs">
+        <span class="badge badge-red">إلزامي للشركات والمطورين والأفراد</span>
+        <h2>4. سياسة صحة المستندات والأوراق الرسمية</h2>
+        <ul>
+          <li>يلتزم كل مطور عقاري (Development Company)، أو شركة وساطة وتسويق عقاري (Broker Company)، أو حساب فردي (Individual) بتقديم مستندات وأوراق رسمية سليمة وصحيحة وسارية المفعول بنسبة 100% عند التسجيل وتوثيق الحساب.</li>
+          <li>تشمل المستندات الرسمية المطلوبة للشركات والمطورين: السجل التجاري الساري والبطاقة الضريبية السارية بصيغة واضحة، وللحساب الفردي: بطاقة الرقم القومي السارية (وجه وظهر) وكافة مسوغات مزاولة النشاط.</li>
+          <li><strong>إخلاء مسؤولية تام للمنصة:</strong> يقر صاحب الحساب (شركة أو مطور أو فردي) بتحمله المسؤولية القانونية والجنائية والمدنية الكاملة عن صحة وسلامة الأوراق والمستندات المرفوعة على التطبيق. ولا تتحمل منصة <strong>Aqar Entrance</strong> أو إدارتها أي مسؤولية أو التزام قانوني من أي نوع في حال كانت الأوراق المقدمة غير سليمة أو غير مطابقة للواقع أو منتهية الصلاحية.</li>
+          <li>يلتزم المعلن بأن تكون كافة الوحدات والمشروعات المعروضة مرخصة ومملوكة له أو مفوضاً رسمياً بتسويقها، مع دقة كافة الأسعار والمساحات وخطط التقسيط المعلنة.</li>
+          <li>يحق لإدارة التطبيق إيقاف أو حظر أي حساب فوراً وحذف جميع إعلاناته دون سابق إنذار في حال ثبوت عدم سلامة أي مستند مرفوع أو تقديم بيانات مضللة.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="ar-clients">
+        <span class="badge badge-blue">خاص بالعملاء والمشترين والمُلاك</span>
+        <h2>5. سياسات والتزامات العميل</h2>
+        <ul>
+          <li><strong>صحة مستندات ملكية العقار للعميل المعلن:</strong> عند قيام العميل بعرض عقاره للبيع أو الإيجار أو التنازل عبر التطبيق، يلتزم برفع عقد ملكية أو تخصيص الوحدة الأصلي (PDF) وصورة بطاقة الرقم القومي السارية (وجه وظهر) سليمة بنسبة 100%، ويتحمل العميل وحده كامل المسؤولية القانونية عن صحة عقد الملكية وخلو العقار من أي نزاعات قضائية أو تصرفات سابقة.</li>
+          <li><strong>سياسة إعلانات تعثر السداد (البيع الكاش السريع):</strong> يلتزم العميل المتعثر بالإفصاح الصحيح والدقيق عن المبلغ المدفوع فعلياً والمبلغ المتبقي والأقساط المستحقة لجهة التمويل أو شركة التطوير، ولا تتحمل المنصة أي مسؤولية عن أي فروق مالية غير مفصح عنها.</li>
+          <li><strong>واجب المعاينة والتحقق القانوني قبل التعاقد:</strong> يلتزم العميل المشتري أو المستأجر بمعاينة العقار على أرض الواقع، والاطلاع على أصول مستندات الملكية والتراخيص والتسلسل القانوني للعقار لدى الجهات الرسمية ومراجعتها قبل دفع أي عربون أو توقيع أي عقود.</li>
+          <li><strong>جدية طلبات المعاينة والتواصل:</strong> يلتزم العميل بإدخال بيانات تواصل صحيحة (الاسم ورقم الهاتف الفعلي) عند طلب معاينة أي عقار، والالتزام بمواعيد المعاينة المتفق عليها، ويُحظر إرسال طلبات وهمية أو غير جادة.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="ar-liability">
+        <span class="badge badge-amber">حدود مسؤولية المنصة</span>
+        <h2>6. طبيعة دور التطبيق وحدود المسؤولية القانونية والمالية</h2>
+        <ul>
+          <li>تعمل منصة <strong>Aqar Entrance</strong> كمنصة إعلانية وتقنية وسيطة تهدف إلى ربط المعلنين (شركات تطوير، شركات وساطة، حسابات فردية، ومُلاك) بالعملاء الباحثين عن عقارات في مختلف محافظات ومدن مصر.</li>
+          <li>المنصة ليست طرفاً في أي عقد بيع أو إيجار أو تنازل أو اتفاق مالي يتم بين المستخدمين، ولا تتدخل في تحصيل أي دفعات أو مقدمات تعاقد أو أقساط.</li>
+          <li>المراجعة التي تجريها إدارة المنصة للمستندات المرفوعة هي مراجعة ظاهرية لتنظيم جودة الإعلانات، ولا تُعد بأي حال من الأحوال شهادة قانونية أو ضماناً قضائياً لصحة المستندات أو سلامة الموقف القانوني للعقار، وتظل المسؤولية كاملة على عاتق مقدم المستند.</li>
+          <li>لا تتحمل المنصة أي مسؤولية عن أي أضرار مباشرة أو غير مباشرة ناتجة عن الاعتماد على بيانات الإعلانات دون التحقق المستقل من الأوراق الرسمية.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="ar-ugc">
+        <span class="badge badge-navy">قواعد النشر والإبلاغ</span>
+        <h2>7. ضوابط المحتوى والإعلانات المحظورة والإبلاغ</h2>
+        <ul>
+          <li>يُحظر تماماً نشر إعلانات وهمية أو مكررة أو استخدام صور غير حقيقية لا تخص العقار المعروض.</li>
+          <li>يُحظر انتحال صفة أي شركة تطوير عقاري أو مكتب وساطة أو شخص آخر، أو رفع مستندات تخص الغير بدون تفويض قانوني رسمي.</li>
+          <li>يُحظر نشر أي محتوى مسيء أو خادش للحياء أو مضلل أو استخدام المنصة في أي أغراض غير مشروعة أو مخالفة للقوانين واللوائح المعمول بها في جمهورية مصر العربية.</li>
+          <li><strong>الإبلاغ عن المخالفات:</strong> يمكن لأي مستخدم الإبلاغ عن أي إعلان أو معلن مخالف مباشرة من داخل صفحة العقار أو صفحة المعلن مع إمكانية إخفائه فوراً من قائمته، وتقوم الإدارة بمراجعة البلاغات وإزالة المحتوى المخالف أو إيقاف الحساب عند الاقتضاء.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="ar-rights">
+        <span class="badge badge-navy">الحقوق والتواصل</span>
+        <h2>8. حقوقك، خصوصية الأطفال، وتعديلات السياسة</h2>
+        <ul>
+          <li><strong>خصوصية الأطفال:</strong> التطبيق موجّه للبالغين (18 عاماً فأكثر) وغير مخصص للأطفال، ولا نجمع بيانات شخصية من الأطفال عن قصد. إذا علمت أن قاصراً قد قدّم بياناته، يرجى مراسلتنا لحذفها فوراً.</li>
+          <li><strong>حقوقك:</strong> يحق لك الوصول إلى بياناتك وتعديلها من داخل التطبيق، وطلب حذف حسابك أو جزء من بياناتك، وسحب إذن الإشعارات في أي وقت من إعدادات جهازك.</li>
+          <li><strong>تعديلات السياسة:</strong> قد نقوم بتحديث هذه السياسة من وقت لآخر لتعكس أي تغييرات قانونية أو تقنية، وسيُحدَّث تاريخ «آخر تحديث» أعلى الصفحة عند نشر أي تعديل.</li>
+          <li><strong>القانون الواجب التطبيق:</strong> تخضع هذه السياسة والشروط لقوانين جمهورية مصر العربية.</li>
+        </ul>
+
+        <h3>التواصل معنا</h3>
+        <p>لأي استفسارات حول الخصوصية أو طلبات حذف البيانات أو الإبلاغ عن المخالفات:</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span>البريد الإلكتروني الرسمي</span>
+            <!-- عدّل البريد الإلكتروني في الأسفل وفي ملف السكربت -->
+            <a class="support-email-link" href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>
+          </div>
+          <div class="contact-item">
+            <span>صفحة حذف الحساب والبيانات</span>
+            <a href="../delete-account/">طلب حذف الحساب إلكترونياً</a>
+          </div>
+          <div class="contact-item">
+            <span>النطاق الجغرافي</span>
+            <strong>جمهورية مصر العربية</strong>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <div data-lang="en" hidden>
+      <section class="hero">
+        <span class="hero-eyebrow">Official Legal Document</span>
+        <h1>Privacy Policy &amp; Terms — Aqar Entrance</h1>
+        <p>This page explains how the <strong>Aqar Entrance</strong> mobile application collects, uses, shares, and protects your personal information, along with the terms governing document authenticity and real estate listings in Egypt.</p>
+        <div class="meta-row">
+          <span><strong>Last updated:</strong> December 18, 2026</span>
+          <span><strong>App name:</strong> Aqar Entrance</span>
+          <span><strong>Package ID:</strong> <code>com.AqarEntrance.platform</code></span>
+        </div>
+      </section>
+
+      <div class="alert-box" role="note">
+        <strong>Important Legal Notice</strong>
+        <p>All documents submitted by real estate development companies, brokerage companies, individual accounts, and clients (Commercial Register, Tax Card, National ID, and property ownership contracts) must be 100% genuine, accurate, and valid. <strong>Aqar Entrance</strong> bears no legal relationship or liability whatsoever if any submitted document is invalid, expired, or inaccurate.</p>
+      </div>
+
+      <nav class="toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#en-data">Data We Collect &amp; How We Use It</a></li>
+          <li><a href="#en-third-party">Permissions &amp; Third-Party Services</a></li>
+          <li><a href="#en-security">Security, Retention &amp; Account Deletion</a></li>
+          <li><a href="#en-docs">Document Authenticity (Companies &amp; Individuals)</a></li>
+          <li><a href="#en-clients">Client Terms &amp; Obligations</a></li>
+          <li><a href="#en-liability">Platform Role &amp; Limitation of Liability</a></li>
+          <li><a href="#en-ugc">User-Generated Content &amp; Reporting</a></li>
+          <li><a href="#en-rights">Your Rights, Children's Privacy &amp; Contact</a></li>
+        </ol>
+      </nav>
+
+      <section class="card" id="en-data">
+        <span class="badge badge-green">Privacy &amp; Data Protection</span>
+        <h2>1. Data We Collect &amp; How We Use It</h2>
+        <p>We collect only the minimum data necessary to operate the app, verify accounts/listings, and connect viewing inquiries. <strong>We do not sell your personal data</strong> to third parties, and the app does not display third-party advertising.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Summary of collected data">
+          <table>
+            <caption>Summary of Data Collected by Aqar Entrance</caption>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Examples of Data</th>
+                <th>Purpose</th>
+                <th>Sharing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Account &amp; Profile Info</strong></td>
+                <td>Full name or company name, email address, phone number, account type (Client, Individual, Broker Company, Development Company), city/work area, company address &amp; contact person, bio, and user ID.</td>
+                <td>Account creation and management, authentication, displaying advertiser info on listings, and support.</td>
+                <td><span class="pill pill-cond">Action-based</span><br>Advertiser name/photo appear on public listings. A client's name and phone are shared with the advertiser only when submitting a viewing request.</td>
+              </tr>
+              <tr>
+                <td><strong>Photos &amp; Videos</strong></td>
+                <td>Profile picture, and property photos/videos you voluntarily upload.</td>
+                <td>Displaying your profile and property listings.</td>
+                <td><span class="pill pill-cond">Published content</span><br>Property media becomes visible to app users after listing approval.</td>
+              </tr>
+              <tr>
+                <td><strong>Verification &amp; Ownership Files</strong></td>
+                <td>Commercial Register and Tax Card (companies), National ID front/back (individual accounts and listing owners), and property ownership/allocation contract (PDF).</td>
+                <td>Identity/listing verification, fraud prevention, and platform compliance only.</td>
+                <td><span class="pill pill-no">Not public / not sold</span><br>Stored privately and never shown publicly or sold; disclosed only if required by law.</td>
+              </tr>
+              <tr>
+                <td><strong>App Activity &amp; Device IDs</strong></td>
+                <td>Saved favorites, viewing requests, content reports, and Firebase Cloud Messaging (FCM) device token.</td>
+                <td>Core app functionality, delivering verification codes (OTP) and notifications, and safety.</td>
+                <td><span class="pill pill-cond">Service provider</span><br>FCM token is processed by Firebase Cloud Messaging solely to deliver push notifications.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>Data minimization:</strong> We do not collect unused government ID or registration numbers during sign-up. Official verification files are requested only during the dedicated verification or owner-listing step.</li>
+          <li><strong>Data we do not collect:</strong> We do not collect payment card or banking credentials (no in-app payments are processed), background precise GPS location, contacts, or SMS messages.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-third-party">
+        <span class="badge badge-blue">Permissions &amp; Third Parties</span>
+        <h2>2. Permissions &amp; Third-Party Services</h2>
+        <h3>A. Integrated Third-Party Services</h3>
+        <ul>
+          <li><strong>Firebase Cloud Messaging &amp; Firebase Core (Google):</strong> Used to deliver push notifications, account verification codes (OTP), and viewing request alerts, including when the app is closed.</li>
+          <li><strong>Google Sign-In &amp; Firebase Authentication (Google):</strong> If you choose to sign in with Google, we receive your Google ID token, name, email address, and profile photo to authenticate or create your account.</li>
+          <li><strong>Cloud Hosting &amp; Object Storage:</strong> API traffic is served over HTTPS, and uploaded images and verification documents are stored in protected cloud storage.</li>
+        </ul>
+        <p>Please review Google's official policies:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy &amp; Security in Firebase</a>.
+        </p>
+
+        <h3>B. Device Permissions</h3>
+        <ul>
+          <li><strong>Internet &amp; Network State:</strong> Required to fetch listings and communicate with our backend APIs.</li>
+          <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Optional; used to display verification codes and inquiry alerts.</li>
+          <li><strong>Photos &amp; Document Picking:</strong> Uses the system photo/file picker only when you explicitly choose to upload an image or PDF; we do not request broad gallery/media read permissions.</li>
+          <li><strong>External Apps (on your action):</strong> Opens Google Maps for property locations, or your phone dialer, WhatsApp, or email client when you tap a contact or support action.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-security">
+        <span class="badge badge-green">Security &amp; Deletion</span>
+        <h2>3. Data Security, Retention &amp; Account Deletion</h2>
+        <ul>
+          <li><strong>Encryption in transit:</strong> All network communication between the app and our servers uses HTTPS/TLS, with cleartext HTTP traffic disabled.</li>
+          <li><strong>Session &amp; credential security:</strong> Authentication tokens (access and refresh tokens) are stored encrypted in platform secure storage (Android Keystore / iOS Keychain), with automatic OS backup disabled (<code>allowBackup=false</code>). <strong>We never store your password in plaintext</strong> on your device.</li>
+          <li><strong>Account isolation:</strong> Local profile caches are scoped strictly to the signed-in account. Signing out clears all tokens, local caches, notifications, and temporary session state.</li>
+          <li><strong>Retention period:</strong> We retain your data while your account remains active. Once you delete your account or submit a deletion request, your account data, profile, favorites, and associated listings are permanently deleted within <strong>30 days</strong>, unless minimal records must be retained by applicable law or to resolve an active fraud investigation or dispute.</li>
+          <li><strong>How to delete your account:</strong> You can permanently delete your account at any time inside the app (<em>Profile</em> or <em>More &amp; Services</em> &rarr; <em>Delete Account Permanently</em>), or online without reinstalling the app using our Account Deletion page below.</li>
+        </ul>
+        <div class="cta-box">
+          <span>Want to delete your account or specific data outside the app?</span>
+          <a class="cta-btn" href="../delete-account/?lang=en">Go to Account Deletion Page</a>
+        </div>
+      </section>
+
+      <section class="card" id="en-docs">
+        <span class="badge badge-red">Mandatory for Companies &amp; Individuals</span>
+        <h2>4. Document Authenticity Policy</h2>
+        <ul>
+          <li>Every Development Company, Broker Company, and Individual advertiser must submit 100% authentic, accurate, and valid official documents when verifying their account.</li>
+          <li>Required documents include a valid Commercial Register and Tax Card for companies, and a valid National ID (front and back) for individual accounts.</li>
+          <li><strong>Full platform disclaimer:</strong> The account holder assumes complete civil, criminal, and legal responsibility for the validity of all uploaded documents. <strong>Aqar Entrance</strong> assumes no liability if submitted documents are invalid, forged, or expired.</li>
+          <li>Advertisers represent that all listed units and projects are owned by them or officially authorized for marketing, and that all listed prices, areas, and installment plans are accurate.</li>
+          <li>Management reserves the right to immediately suspend or ban any account and remove all of its listings without prior notice if any submitted document is found to be invalid or misleading.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-clients">
+        <span class="badge badge-blue">Clients, Buyers &amp; Owners</span>
+        <h2>5. Client Terms &amp; Obligations</h2>
+        <ul>
+          <li><strong>Listing owners:</strong> Clients listing a property for sale, rent, or resale must upload the genuine ownership/allocation contract (PDF) and valid National ID (front and back), bearing sole legal responsibility for its validity and absence of legal disputes.</li>
+          <li><strong>Distressed-sale listings:</strong> Clients must accurately disclose the amount already paid, remaining balance, and installments due to the developer or financing entity. The platform is not liable for undisclosed financial discrepancies.</li>
+          <li><strong>Due diligence before contracting:</strong> Buyers and tenants must inspect the property in person and independently verify original ownership deeds and licenses before paying any deposit or signing any contract.</li>
+          <li><strong>Genuine viewing requests:</strong> Clients must provide accurate contact information (name and active phone number) and may not submit fake or spam viewing inquiries.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-liability">
+        <span class="badge badge-amber">Limitation of Liability</span>
+        <h2>6. Platform Role &amp; Limitation of Liability</h2>
+        <ul>
+          <li><strong>Aqar Entrance</strong> operates solely as an advertising and technology intermediary connecting advertisers (developers, brokerage companies, individual accounts, and owners) with users looking for real estate across Egypt.</li>
+          <li>The platform is not a party to any sale, lease, assignment, or financial agreement between users and does not collect down payments or installments.</li>
+          <li>Any review of uploaded documents by our team is a preliminary administrative check to maintain listing quality and is not a legal certification or judicial guarantee.</li>
+          <li>The platform is not liable for any direct or indirect damages arising from relying on listing details without independent verification of official papers.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-ugc">
+        <span class="badge badge-navy">Content Rules &amp; Reporting</span>
+        <h2>7. User-Generated Content &amp; Reporting</h2>
+        <ul>
+          <li>Posting fake, duplicate, or misleading listings, or uploading images that do not belong to the listed property, is strictly prohibited.</li>
+          <li>Impersonating any developer, brokerage, or person, or uploading someone else's documents without official authorization, is strictly prohibited.</li>
+          <li>Posting abusive, offensive, or unlawful content violating the laws of the Arab Republic of Egypt is strictly prohibited.</li>
+          <li><strong>Reporting violations:</strong> Any user can report a violating property listing or advertiser directly from the property or advertiser screen and immediately hide it from their feed. Our team reviews reports and removes offending content or accounts when appropriate.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="en-rights">
+        <span class="badge badge-navy">Rights &amp; Contact</span>
+        <h2>8. Your Rights, Children's Privacy &amp; Policy Updates</h2>
+        <ul>
+          <li><strong>Children's privacy:</strong> This app is intended for adults aged <strong>18 and over</strong>. It is not directed at children, and we do not knowingly collect personal data from children. If you believe a minor submitted personal data, please contact us for prompt deletion.</li>
+          <li><strong>Your rights:</strong> You may access and update your profile information in the app, request deletion of your account or specific data, and disable push notifications anytime in your device settings.</li>
+          <li><strong>Changes to this policy:</strong> We may update this policy from time to time. The "Last updated" date at the top reflects the latest revision.</li>
+          <li><strong>Governing law:</strong> This policy and these terms are governed by the laws of the Arab Republic of Egypt.</li>
+        </ul>
+
+        <h3>Contact Us</h3>
+        <p>For privacy inquiries, data deletion requests, or violation reports, contact our team:</p>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span>Official Support Email</span>
+            <a class="support-email-link" href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>
+          </div>
+          <div class="contact-item">
+            <span>Account &amp; Data Deletion</span>
+            <a href="../delete-account/?lang=en">Request Account Deletion Online</a>
+          </div>
+          <div class="contact-item">
+            <span>Jurisdiction</span>
+            <strong>Arab Republic of Egypt</strong>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div data-lang="ar">&copy; 2026 Aqar Entrance. جميع الحقوق محفوظة.</div>
+    <div data-lang="en" hidden>&copy; 2026 Aqar Entrance. All rights reserved.</div>
+    <nav aria-label="Footer links">
+      <a href="./" data-lang="ar">سياسة الخصوصية</a>
+      <a href="../delete-account/" data-lang="ar">حذف الحساب والبيانات</a>
+      <a href="./?lang=en" data-lang="en" hidden>Privacy Policy</a>
+      <a href="../delete-account/?lang=en" data-lang="en" hidden>Account Deletion</a>
+    </nav>
+  </footer>
+
+  <script>
+    // === عدّل البريد الإلكتروني هنا (وفي روابط mailto أعلاه إن رغبت بدعم عدم تفعيل JavaScript) ===
+    const SUPPORT_EMAIL = 'YOUR_SUPPORT_EMAIL@example.com';
+
+    (function () {
+      document.querySelectorAll('.support-email-link').forEach((el) => {
+        el.textContent = SUPPORT_EMAIL;
+        el.setAttribute('href', 'mailto:' + encodeURIComponent(SUPPORT_EMAIL).replace(/%40/g, '@'));
+      });
+
+      const root = document.documentElement;
+      const toggleBtn = document.getElementById('lang-toggle');
+      const skipLink = document.querySelector('.skip-link');
+      const arNodes = document.querySelectorAll('[data-lang="ar"]');
+      const enNodes = document.querySelectorAll('[data-lang="en"]');
+
+      function setLang(lang) {
+        const isEn = lang === 'en';
+        root.lang = isEn ? 'en' : 'ar';
+        root.dir = isEn ? 'ltr' : 'rtl';
+        document.title = isEn
+          ? 'Privacy Policy & Terms — Aqar Entrance'
+          : 'سياسة الخصوصية والشروط — Aqar Entrance';
+        toggleBtn.textContent = isEn ? 'العربية' : 'English';
+        toggleBtn.setAttribute('aria-label', isEn ? 'التبديل إلى اللغة العربية' : 'Switch language to English');
+        if (skipLink) {
+          skipLink.textContent = isEn ? skipLink.dataset.skipEn : skipLink.dataset.skipAr;
+        }
+        arNodes.forEach((n) => { n.hidden = isEn; });
+        enNodes.forEach((n) => { n.hidden = !isEn; });
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      setLang(params.get('lang') === 'en' ? 'en' : 'ar');
+
+      toggleBtn.addEventListener('click', () => {
+        const next = root.lang === 'en' ? 'ar' : 'en';
+        setLang(next);
+        const url = new URL(window.location.href);
+        if (next === 'en') url.searchParams.set('lang', 'en');
+        else url.searchParams.delete('lang');
+        window.history.replaceState({}, '', url);
+      });
+    })();
+  </script>
+</body>
+</html>
